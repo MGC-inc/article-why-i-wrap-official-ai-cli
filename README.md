@@ -16,7 +16,7 @@ Claude Code か Codex に、こう頼んでください。
 |---|---|
 | [`agent-call/`](agent-call/) | agent-call: AIの呼び方を一つにまとめるCLI |
 | [`data/token-drop.csv`](data/token-drop.csv) | 報告を一回頼むごとに読ませていた、およその量 |
-| [`data/where-rules-work.csv`](data/where-rules-work.csv) | ラッパーを通るかどうかで決まる |
+| [`data/where-rules-work.csv`](data/where-rules-work.csv) | 決まりが効くのは、ラッパーを通った仕事だけ |
 | [`data/speed-check.csv`](data/speed-check.csv) | 一回ずつ測った、およその秒数 |
 | [`sources.md`](sources.md) | 記事に出てきた事実の出典 |
 
